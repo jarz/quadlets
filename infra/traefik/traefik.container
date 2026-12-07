@@ -4,7 +4,7 @@ After=network-online.target
 Wants=network-online.target
 
 [Container]
-Image=docker.io/traefik:v3.6.2
+Image=docker.io/traefik:v3.6.2@sha256:aaf0f6185419a50c74651448c1a5bf4606bd2d2ddb7b8749eed505d55bf8b8ea
 PublishPort=8080:80
 PublishPort=8443:443
 PublishPort=8081:8080
